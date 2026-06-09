@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-slate-900);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 1.125rem; /* text-lg base for senior readability */
+  line-height: 1.75;
+}
