@@ -1,7 +1,16 @@
 import Header from '@/components/Common/Header';
 import StickyCTA from '@/components/Common/StickyCTA';
 import Footer from '@/components/Common/Footer';
-import { Hero, StatsBar, Testimonials, Benefits, TrustBar, Story, Offer } from './_sections';
+import {
+  Hero,
+  ProblemRecognition,
+  StatsBar,
+  Testimonials,
+  TransformationStory,
+  Benefits,
+  Offer,
+  UrgencyClose,
+} from './_sections';
 
 export default function Design2Page() {
   return (
@@ -9,12 +18,13 @@ export default function Design2Page() {
       <Header />
       <main>
         <Hero />
+        <ProblemRecognition />
         <StatsBar />
         <Testimonials />
+        <TransformationStory />
         <Benefits />
-        <TrustBar />
-        <Story />
         <Offer />
+        <UrgencyClose />
       </main>
       <Footer />
       <StickyCTA designVariant="design-2" />

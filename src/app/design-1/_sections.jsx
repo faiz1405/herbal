@@ -7,11 +7,16 @@ const V = 'design-1';
 export function Hero() {
   return (
     <section className="bg-amber-50 px-4 py-10 text-center">
-      <p className="font-semibold text-emerald-700">Resmi & Terpercaya</p>
+      <p className="font-semibold text-emerald-700">
+        Terdaftar BPOM RI · Bersertifikat Halal MUI
+      </p>
       <h1 className="mt-2 text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl">
-        {PRODUCT.brand}: Terdaftar BPOM & Halal MUI
+        Akhirnya, Propolis yang Bisa Bapak/Ibu Buktikan Sendiri Keasliannya
       </h1>
-      <p className="mt-4 text-xl text-slate-700">{PRODUCT.tagline}</p>
+      <p className="mt-4 text-xl text-slate-700">
+        Di tengah ratusan produk herbal yang beredar, {PRODUCT.brand} hadir dengan bukti nyata
+        yang bisa Bapak/Ibu periksa sendiri — bukan sekadar klaim.
+      </p>
       <div
         aria-hidden
         className="mx-auto my-6 flex h-56 w-56 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700"
@@ -32,38 +37,64 @@ export function TrustBar() {
   );
 }
 
-export function Certifications() {
-  const items = [
-    { t: 'Terdaftar BPOM RI', d: `Nomor registrasi ${PRODUCT.bpom}, legal & aman dikonsumsi.` },
-    { t: 'Sertifikat Halal MUI', d: `Nomor ${PRODUCT.halal}, terjamin kehalalannya.` },
-    { t: 'Uji Laboratorium', d: 'Diuji di laboratorium tersertifikasi untuk kemurnian.' },
-    { t: 'Diproduksi Pabrik GMP', d: 'Standar produksi Good Manufacturing Practice.' },
-  ];
+export function ProblemAgitate() {
   return (
     <section className="px-4 py-10">
-      <h2 className="text-center text-2xl font-bold text-slate-900">Mengapa Aman Dipercaya?</h2>
-      <div className="mx-auto mt-6 grid max-w-3xl gap-4 sm:grid-cols-2">
-        {items.map((i) => (
-          <div key={i.t} className="rounded-xl border border-slate-200 bg-white p-5">
-            <h3 className="text-xl font-semibold text-emerald-800">{i.t}</h3>
-            <p className="mt-1 text-slate-600">{i.d}</p>
-          </div>
-        ))}
-      </div>
+      <h2 className="text-center text-2xl font-bold text-slate-900">
+        Jujur — Berapa Produk Herbal yang Sudah Bapak/Ibu Coba Tapi Hasilnya Mengecewakan?
+      </h2>
+      <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-slate-700">
+        Produk herbal makin mudah ditemukan — di marketplace, di media sosial, di warung sebelah
+        rumah. Tampilannya meyakinkan, klaimnya luar biasa.
+      </p>
+      <p className="mx-auto mt-3 max-w-2xl text-center text-lg text-slate-700">
+        Tapi saat dicoba? Hasilnya tidak sesuai harapan. Atau lebih mengkhawatirkan: tidak jelas
+        apa kandungannya, tidak ada nomor BPOM yang bisa dicek.
+      </p>
+      <p className="mx-auto mt-3 max-w-2xl text-center text-lg font-semibold text-slate-800">
+        Bapak/Ibu berhak mendapat produk yang benar-benar bisa dipercaya — bukan hanya diklaim
+        aman, tapi bisa dibuktikan.
+      </p>
+    </section>
+  );
+}
+
+export function Solve() {
+  return (
+    <section className="bg-emerald-50 px-4 py-10">
+      <h2 className="text-center text-2xl font-bold text-slate-900">
+        Inilah yang Membedakan {PRODUCT.brand}
+      </h2>
+      <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-slate-700">
+        {/* TODO: replace with real composition and concentration */}
+        {PRODUCT.brand} dibuat dari ekstrak propolis murni yang melewati proses standarisasi ketat
+        sebelum sampai ke tangan Bapak/Ibu.
+      </p>
+      <p className="mx-auto mt-3 max-w-2xl text-center text-lg text-slate-700">
+        {/* TODO: replace with real composition list */}
+        Kandungannya: ekstrak propolis murni, madu alami, dan bahan herbal pilihan tanpa pengawet
+        berbahaya.
+      </p>
+      <p className="mx-auto mt-4 max-w-2xl text-center text-base font-semibold text-emerald-700">
+        Setiap produksi diuji di laboratorium tersertifikasi. Nomor registrasi BPOM{' '}
+        {PRODUCT.bpom} bisa dicek langsung di cekbpom.go.id.
+      </p>
     </section>
   );
 }
 
 export function Benefits() {
   const items = [
-    'Membantu menjaga daya tahan tubuh',
-    'Mendukung pemulihan & energi harian',
-    'Antioksidan alami dari propolis murni',
-    'Cocok untuk kebutuhan usia 50+',
+    'Daya tahan tubuh terasa lebih terjaga',
+    'Energi harian lebih stabil — tidak mudah lelah di tengah aktivitas',
+    'Perlindungan antioksidan alami untuk sel-sel tubuh',
+    'Aman dikonsumsi jangka panjang — diformulasikan untuk usia 50+',
   ];
   return (
     <section className="bg-amber-50 px-4 py-10">
-      <h2 className="text-center text-2xl font-bold text-slate-900">Manfaat Utama</h2>
+      <h2 className="text-center text-2xl font-bold text-slate-900">
+        Manfaat yang Bisa Bapak/Ibu Rasakan
+      </h2>
       <ul className="mx-auto mt-6 max-w-2xl space-y-3">
         {items.map((b) => (
           <li key={b} className="flex items-start gap-3 rounded-xl bg-white p-4 text-lg text-slate-700">
@@ -76,29 +107,36 @@ export function Benefits() {
   );
 }
 
-export function Composition() {
+export function Testimonials() {
+  const items = [
+    {
+      // TODO: replace with real testimonial — sebutkan perubahan konkret + durasi
+      q: 'Setelah rutin konsumsi, badan terasa lebih bugar dan tidak mudah sakit.',
+      name: '[NAMA_1]',
+      detail: '[USIA_1] th · [KOTA_1]',
+    },
+    {
+      // TODO: replace with real testimonial
+      q: 'Stamina membaik, aktivitas sehari-hari terasa lebih ringan.',
+      name: '[NAMA_2]',
+      detail: '[USIA_2] th · [KOTA_2]',
+    },
+  ];
   return (
     <section className="px-4 py-10">
-      <h2 className="text-center text-2xl font-bold text-slate-900">Komposisi</h2>
-      <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-slate-700">
-        {/* TODO: real composition */}
-        Ekstrak propolis murni, madu alami, dan bahan herbal pilihan tanpa bahan pengawet
-        berbahaya.
-      </p>
-    </section>
-  );
-}
-
-export function Testimonial() {
-  return (
-    <section className="bg-emerald-50 px-4 py-10">
-      <figure className="mx-auto max-w-2xl rounded-2xl bg-white p-6 text-center">
-        <blockquote className="text-lg italic text-slate-700">
-          {/* TODO: real testimonial */}
-          “Setelah rutin konsumsi, badan terasa lebih bugar dan jarang sakit.”
-        </blockquote>
-        <figcaption className="mt-3 font-semibold text-slate-900">— Bapak Hartono, 58 th</figcaption>
-      </figure>
+      <h2 className="text-center text-2xl font-bold text-slate-900">
+        Kata Mereka yang Sudah Merasakan
+      </h2>
+      <div className="mx-auto mt-6 grid max-w-3xl gap-4 sm:grid-cols-2">
+        {items.map((t) => (
+          <figure key={t.name} className="rounded-2xl border border-slate-200 bg-white p-5">
+            <blockquote className="text-lg italic text-slate-700">"{t.q}"</blockquote>
+            <figcaption className="mt-3 font-semibold text-slate-900">
+              — {t.name}, {t.detail}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
     </section>
   );
 }
@@ -106,11 +144,12 @@ export function Testimonial() {
 export function Offer() {
   return (
     <section className="px-4 py-10 text-center">
-      <h2 className="text-2xl font-bold text-slate-900">Penawaran Spesial Hari Ini</h2>
+      <h2 className="text-2xl font-bold text-slate-900">Penawaran Khusus Hari Ini</h2>
       <p className="mt-3 text-lg text-slate-500">
         <span className="line-through">{PRODUCT.priceStrikethrough}</span>{' '}
         <span className="text-3xl font-extrabold text-emerald-700">{PRODUCT.price}</span>
       </p>
+      <p className="mt-1 text-slate-500">Harga promo berlaku selama stok masih tersedia.</p>
       <div className="mx-auto mt-6 max-w-md">
         <WhatsAppButton text="Pesan Sekarang via WhatsApp" designVariant={V} />
       </div>
@@ -120,13 +159,28 @@ export function Offer() {
 
 export function FAQ() {
   const qa = [
-    { q: 'Apakah produk ini aman?', a: `Ya, terdaftar BPOM (${PRODUCT.bpom}) dan Halal MUI.` },
-    { q: 'Bagaimana cara pemesanan?', a: 'Klik tombol WhatsApp, CS kami akan membantu Anda.' },
-    { q: 'Berapa lama pengiriman?', a: 'Umumnya 2–4 hari kerja ke seluruh Indonesia.' },
+    {
+      q: 'Nomor BPOM-nya asli? Bisa dicek sendiri?',
+      a: `Bisa. Nomor registrasi kami ${PRODUCT.bpom} — cek langsung di cekbpom.go.id. Halal MUI: ${PRODUCT.halal}.`,
+    },
+    {
+      q: 'Aman untuk penderita kondisi tertentu seperti diabetes atau hipertensi?',
+      a: 'Umumnya aman. Namun jika Bapak/Ibu sedang dalam pengobatan dokter, sebaiknya konsultasikan terlebih dahulu.',
+    },
+    {
+      q: 'Berapa lama sampai terasa manfaatnya?',
+      a: 'Bervariasi tiap orang. Sebagian pelanggan merasakan perubahan dalam 2–4 minggu konsumsi rutin.',
+    },
+    {
+      q: 'Bagaimana cara memesan?',
+      a: 'Klik tombol WhatsApp — CS kami akan konfirmasi stok dan membantu proses pesanan Bapak/Ibu.',
+    },
   ];
   return (
     <section className="bg-amber-50 px-4 py-10">
-      <h2 className="text-center text-2xl font-bold text-slate-900">Pertanyaan Umum</h2>
+      <h2 className="text-center text-2xl font-bold text-slate-900">
+        Pertanyaan yang Sering Ditanyakan
+      </h2>
       <div className="mx-auto mt-6 max-w-2xl space-y-3">
         {qa.map((i) => (
           <details key={i.q} className="rounded-xl bg-white p-4">

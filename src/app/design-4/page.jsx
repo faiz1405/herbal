@@ -1,7 +1,17 @@
 import Header from '@/components/Common/Header';
 import StickyCTA from '@/components/Common/StickyCTA';
 import Footer from '@/components/Common/Footer';
-import { Hero, TrustBar, SymptomHook, Benefits, SocialProof, Certifications, Offer, FAQ } from './_sections';
+import {
+  Hero,
+  SymptomHook,
+  StatsBar,
+  ProblemAgitate,
+  Benefits,
+  Testimonials,
+  Certifications,
+  Offer,
+  FAQ,
+} from './_sections';
 
 export default function Design4Page() {
   return (
@@ -9,10 +19,11 @@ export default function Design4Page() {
       <Header />
       <main>
         <Hero />
-        <TrustBar />
         <SymptomHook />
+        <StatsBar />
+        <ProblemAgitate />
         <Benefits />
-        <SocialProof />
+        <Testimonials />
         <Certifications />
         <Offer />
         <FAQ />
